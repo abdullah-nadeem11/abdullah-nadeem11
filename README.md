@@ -19,7 +19,7 @@
 
 ### 📌 Current Focus
 * 🍿 Building a smart Letterboxd-style film recommender using the TMDB API.
-* ⚙️ Scaling automated lead extraction pipelines and custom AI agents.## Hi there 👋
+* ⚙️ Scaling automated lead extraction pipelines and custom AI agents.
 
 <!--
 **abdullah-nadeem11/abdullah-nadeem11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
