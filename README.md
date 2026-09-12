@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Top Banner Header -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0055ff&height=200&section=header&text=Your%20Name&fontSize=70&fontColor=ffffff" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=006994&height=200&section=header&text=Abdullah%Nadeem&fontSize=70&fontColor=ffffff" />
   
   <h3>AI Systems & Automation Engineer</h3>
   
