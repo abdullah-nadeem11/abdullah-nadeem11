@@ -1,6 +1,6 @@
 <div align="center">
   <!-- Top Banner Header -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=006994&height=200&section=header&text=Abdullah%Nadeem&fontSize=70&fontColor=ffffff" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0055ff&height=200&section=header&text=Abdullah%20Nadeem&fontSize=70&fontColor=ffffff" />
   
   <h3>AI Systems & Automation Engineer</h3>
   
@@ -11,14 +11,14 @@
 
   <!-- Connect Badges Header -->
   <p>
-    <a href="https://yourportfolio.com"><img src="https://img.shields.io/badge/PORTFOLIO-YOURSITE.COM-4A148C?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-    <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-    <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-    <a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+    <a href="https://abdullahnadeem.dev"><img src="https://img.shields.io/badge/PORTFOLIO-ABDULLAHNADEEM.DEV-4A148C?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
+    <a href="https://linkedin.com/in/abdullah-nadeem11"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+    <a href="mailto:contact@abdullahnadeem.dev"><img src="https://img.shields.io/badge/EMAIL-CONTACT-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+    <a href="https://github.com/abdullah-nadeem11"><img src="https://img.shields.io/badge/GITHUB-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   </p>
 
   <p>
-    <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=blue" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=abdullah-nadeem11&style=flat-square&color=blue" alt="Profile Views" />
   </p>
 </div>
 
@@ -93,7 +93,7 @@ An advanced multi-stage AI research engine designed to perform deep retrieval, s
 * **Scale:** Multi-step processing executing recursive search, source synthesis, and document drafting
 * **Performance:** Asynchronous pipeline architecture built for low-latency execution across 11 sequential steps
 * **Impact:** Open-source AI portfolio project & primary academic research tool
-* **Repository:** [github.com/YOUR_GITHUB_USERNAME/intellex](https://github.com/YOUR_GITHUB_USERNAME)
+* **Repository:** [github.com/abdullah-nadeem11/intellex](https://github.com/abdullah-nadeem11/intellex)
 
 Architected to solve complex retrieval problems by splitting search, reasoning, and synthesis into dedicated pipeline nodes rather than relying on single-prompt calls.
 </details>
@@ -109,7 +109,7 @@ Production-ready autonomous AI systems built for client infrastructure, automati
 * **Scale:** Autonomous background workflow processing and multi-system API integration
 * **Security:** Organization-isolated credentials and data security protocols
 * **Impact:** Active production deployments for client operational systems
-* **Repository:** [github.com/YOUR_GITHUB_USERNAME/sevion](https://github.com/YOUR_GITHUB_USERNAME)
+* **Repository:** [github.com/abdullah-nadeem11/sevion-agents](https://github.com/abdullah-nadeem11/sevion-agents)
 
 Handles complex business process execution by integrating custom LLM orchestration with enterprise webhooks and low-latency database backends.
 </details>
@@ -139,13 +139,13 @@ Handles complex business process execution by integrating custom LLM orchestrati
 # GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abdullah-nadeem11&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 <br />
 
 ### Contribution Snake
-![Snake Animation](https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg)
+![Snake Animation](https://raw.githubusercontent.com/abdullah-nadeem11/abdullah-nadeem11/output/github-contribution-grid-snake-dark.svg)
 
 ---
 
