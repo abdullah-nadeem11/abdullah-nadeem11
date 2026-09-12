@@ -1,44 +1,67 @@
-# Hi there, I'm Abdullah 👋
+# About
 
-**BSAI Student @ LGU** | Building AI Agents, Automation Workflows & Web Applications
+AI Systems & Full Stack Engineer focused on building multi-agent automation pipelines, real-time research engines, and custom AI infrastructure for businesses.
 
----
+Founder of **Sevion**, an AI agency deploying custom AI automation systems to eliminate repetitive operational workflows, customer support, and automated follow-ups. Currently a **BSAI** student, balancing AI theory with production engineering.
 
-### 🚀 What I Do
-* ⚡ **AI & Automation:** Designing complex workflows in **n8n**, connecting custom LLM chains, and integrating webhooks.
-* 🎙️ **Voice & Conversational AI:** Developing custom voice agents using **ElevenLabs APIs**.
-* 📊 **Machine Learning Systems:** Built predictive models including a **Box Office Predictor**.
-* 🌐 **Full-Stack AI Web Apps:** Deploying modern frontends powered by AI integrations and REST APIs.
-
----
-
-### 🛠️ Tech & Tools
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-FF6D5A?style=for-the-badge&logo=n8n&logoColor=white)
+**Open To:**
+* Custom AI Automation & Agentic Systems Contracting
+* Full Stack / Backend Engineering Roles (Remote)
+* AI Infrastructure & Pipeline Consulting
 
 ---
 
-### 📌 Current Focus
-* 🍿 Building a smart Letterboxd-style film recommender using the TMDB API.
-* ⚙️ Scaling automated lead extraction pipelines and custom AI agents.
+# Tech Stack
 
-<!--
-**abdullah-nadeem11/abdullah-nadeem11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Languages & Frameworks**
+* Python | TypeScript | Next.js | Node.js | FastAPI
 
-Here are some ideas to get you started:
+**AI & Automation Infrastructure**
+* LangChain | LlamaIndex | OpenAI APIs | Groq | Vector Databases
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Databases & Storage**
+* PostgreSQL | Supabase | Redis | Pinecone
+
+**Cloud & DevOps**
+* Docker | Vercel | GitHub Actions | Tailscale
+
+---
+
+# Featured Projects
+
+### Intellex — 11-Step AI Research Engine
+An advanced multi-stage AI research engine designed to perform deep information retrieval, synthesis, and structured reporting across complex query pipelines.
+* **Stack:** Python, Next.js, TypeScript, Vector DB, LLM Orchestration
+* **Scale:** Multi-step pipeline executing recursive search, source synthesis, and structured reporting
+* **Performance:** Asynchronous pipeline architecture for minimal latency across 11 sequential execution steps
+* **Impact:** Open-source portfolio project & primary academic research tool
+* **Repository:** `github.com/YOUR_USERNAME/intellex`
+
+---
+
+### Custom AI Automation Suite — Sevion
+Production-ready autonomous AI agents engineered for B2B client operations, handling inbound lead qualification, customer support, and repetitive workflow automation.
+* **Stack:** Python, FastAPI, Webhooks, LLM Workflows, Integration APIs
+* **Scale:** Handles multi-channel client inquiries and background task processing
+* **Security:** Isolated API key management, environment security, and organization-level data boundaries
+* **Impact:** Active production deployments for client infrastructure
+* **Repository:** `github.com/YOUR_USERNAME/sevion-core`
+
+---
+
+# Current Focus
+
+```yaml
+current_focus:
+  learning:
+    - Advanced Multi-Agent Orchestration Systems
+    - Real-Time LLM Streaming & Voice Agents
+  building:
+    - Intellex: 11-step autonomous research pipeline
+    - Sevion: Client automation systems and agent deployment
+  exploring:
+    - Local LLM inference optimization & fine-tuning
+    - Vector database retrieval strategies (Hybrid Search / RAG)
+  open_to:
+    - AI Automation & Agent Engineering Consulting
+    - Technical Collaborations
